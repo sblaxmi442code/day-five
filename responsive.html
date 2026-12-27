@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            box-sizing: border-box;
+        }
+        body{
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        header{
+            background-color: blue;
+            width: 100%;
+            color: white;
+            text-align: center;
+            padding: 10px;
+
+        }
+        nav{
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            background-color: purple;
+            padding: 10px;
+            width: 100%;
+
+        }
+        nav a{
+            color: white;
+            text-decoration: none;
+            padding: 5px 10px ;
+        }
+        .container{
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+            width: 100%;
+            padding: 20px;
+
+        }
+        .card{
+            width: 100%;
+            background-color:pink;
+            text-align: center;
+            padding: 20px;
+            border-radius: 20px;
+        }
+        .card img{
+            /*width: 100%;*/
+            padding: 20px;
+            box-shadow: 3px 3px 5px lightblue;
+            max-width: 100%;
+        }
+        h3{
+            font-size: 20px;
+        }
+        footer{
+            width: 100%;
+            background-color: black;
+            text-align: center;
+            color: white;
+            padding: 30px;
+        }
+        @media(min-width:600px){
+            .container{
+                grid-template-columns: 1fr 1fr ;
+            }
+        }
+        @media(min-width:900px){
+            .container{
+                grid-template-columns: 1fr 1fr 1fr;
+            }
+        }
+        header{
+            background-color:lightblue;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to my responsive Web Design </h1>
+        <p>THe Responsive web design (RWD) will open mobile (📱),tablet(💻),and Desktop (🖥️),screens</p>
+    </header>
+        <nav>
+            <a href="">HOme</a>
+            <a href="">About</a>
+            <a href="">contact</a>
+            <a href="">service</a>
+        </nav>
+        <main>
+        <div class="container">
+            <div class="card">
+               <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCM_MYvEGIvf5YcPa_kUyZ60Y0EI17EawKPmE7fdzXuQ&s=10">
+               <h3>DOG</h3>
+               <p>The Dog is very cute🐶😍</p>
+            </div>
+            <div class="card">
+                <img src="https://picsum.photos/seed/picsum/536/354">
+                <h3>Mountain</h3>
+                <p>This place located in mahalingapur</p>
+            </div>
+            <div class="card">
+                <img src="https://miro.medium.com/v2/resize:fit:1000/1*TYMKEhU1JSCRBClgjXbplw.jpeg">
+                <h3>Computer</h3>
+                <p>i am using this computer for my study work</p>
+
+            </div>
+            </main>
+            <footer>
+                <p>@copy right reserved for kle campus</p>
+            </footer>
+
+        </div>
+    </header>
+
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+           
+        }
+        h1{
+            text-align: center;
+        }
+        .container{
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 80px;
+        }
+       .card{
+        width: 250px;
+        background-color: white;
+        text-align: center;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px gray;
+        transition: 0.5s;
+    
+       }
+       .basic{
+        border-top: 6px solid blue;
+       }
+       .standard{
+        border-top: 6px solid green;
+       }
+       .premium{
+         border-top: 6px solid orange;
+       }
+       .card:hover{
+           box-shadow:  0 8px 20px yellow  ;
+           transform: translateY(-20px);
+
+       }
+       button{
+        background-color: blue;
+        color: white;
+        border-radius: 10px;
+        padding: 10px 20px ;
+        border: none;
+       }
+       button:hover{
+         background-color: orange;
+         color: white;
+       }
+       @media(max-width: 600px){
+        .container{
+            flex-direction: column;
+            text-align: center;
+        }
+       }
+    </style>
+</head>
+<body>
+    <h1>Our Courses</h1>
+    <div class="container">
+        <div class=" card basic">
+            <h2>BASIC</h2>
+            <h3>₹999</h3>
+            <p>html</p>
+            <button>Enroll</button>
+        </div>
+        <div class=" card standard">
+            <h2>Standard</h2>
+            <h3>₹ 1,999</h3>
+            <p>html+css</p>
+            <button>Enroll</button>
+        </div>
+        <div class=" card premium">
+            <h2>Premium</h2>
+            <h3>₹ 2,999</h3>
+            <p>html+Css+js</p>
+            <button>Enroll</button>
+        </div>
+        
+
+        
+
+
+
+    </div>
+</body>
+</html>
